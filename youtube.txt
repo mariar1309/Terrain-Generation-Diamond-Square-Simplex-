@@ -1,0 +1,7 @@
+The animations will show gradual building of a realistic looking terrain using Diamond-Square recursive algorithm and Simplex noise, 
+and then gradual eroding on the same terrain.
+
+animation1 shows an example of Diamond-Square algorithm filling out a small 33x33 2D grid.
+animation2 shows an example of the same Diamond-Square algorithm applied on a larger 513x513 grid. This is the grid I will use to build my 3D terrain.
+animation3 shows a three-way comparison of using only Diamong-Square, only Simplex, and a Hybrid of the two for terrain generation.
+animation4 shows the final building of the hybrid DS-Simplex terrain and its erosion over time due to water and wind.
